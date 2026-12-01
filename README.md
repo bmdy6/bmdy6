@@ -16,16 +16,16 @@ Tools for AI agents, and personal projects built around real workflows.
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/bmdy6/job-agent-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bmdy6/job-agent-mcp/main/docs/readme/hero-dark.zh-CN.png"><img src="https://raw.githubusercontent.com/bmdy6/job-agent-mcp/main/docs/readme/hero-light.zh-CN.png" width="400" alt="job-agent-mcp：合成岗位数据的实际离线查询与看板输出"></picture></a><br><strong><a href="https://github.com/bmdy6/job-agent-mcp">job-agent-mcp</a></strong> · 招牌项目<br>让 Codex / Claude Code 协助采集岗位、评分与拟稿，审核投递批次，再核对原站回执。<br><sub>图为合成数据的离线演示。</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/bmdy6/research-mcp"><img src="https://raw.githubusercontent.com/bmdy6/research-mcp/main/docs/readme/showcase/banner.zh-CN.webp" width="400" alt="research-mcp：旧版五源搜索的真实终端输出"></a><br><strong><a href="https://github.com/bmdy6/research-mcp">research-mcp</a></strong> · MCP 服务<br>按问题选择搜索渠道，检索网页、论文、代码与视频，再读取原文。</td>
-<td width="50%" valign="top"><a href="https://github.com/bmdy6/stylepolish"><img src="https://raw.githubusercontent.com/bmdy6/stylepolish/main/docs/images/promo-poster.jpg" width="400" alt="StylePolish：输入框下方显示整句润色预览"></a><br><strong><a href="https://github.com/bmdy6/stylepolish">stylepolish</a></strong> · macOS 应用<br>在输入框停笔后帮你润色，保留你的口吻。<a href="https://github.com/bmdy6/stylepolish/releases/latest">下载</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/bmdy6/stylepolish"><img src="https://raw.githubusercontent.com/bmdy6/stylepolish/main/docs/images/promo-poster.jpg" width="400" alt="StylePolish：输入框下方显示整句润色预览"></a><br><strong><a href="https://github.com/bmdy6/stylepolish">stylepolish</a></strong> · macOS 应用<br>在输入框停笔后帮你润色，保留你的口吻。<a href="https://github.com/bmdy6/stylepolish/releases/latest">下载</a></td>
 <td width="50%" valign="top"><a href="https://github.com/bmdy6/knowledge-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bmdy6/knowledge-mcp/main/docs/images/zh/hero-dark.png"><img src="https://raw.githubusercontent.com/bmdy6/knowledge-mcp/main/docs/images/zh/hero-light.png" width="400" alt="knowledge-mcp：搜索返回行号和片段，再预览修改 diff"></picture></a><br><strong><a href="https://github.com/bmdy6/knowledge-mcp">knowledge-mcp</a></strong> · MCP 服务<br>Markdown + Git 的个人知识库，搜索定位到行号，写入前预览 diff。</td>
-<td width="50%" valign="top"><a href="https://github.com/bmdy6/footage-mcp"><img src="https://raw.githubusercontent.com/bmdy6/footage-mcp/main/docs/inspect-nasa.jpg" width="400" alt="footage-mcp：从 NASA 视频里抽出的 6 帧拼图"></a><br><strong><a href="https://github.com/bmdy6/footage-mcp">footage-mcp</a></strong> · MCP 服务<br>按文案找视频、音乐和音效，先看帧再下载，导出署名与授权信息。</td>
 </tr>
 </table>
 
-也可以看 [job-agent-mcp](https://github.com/bmdy6/job-agent-mcp) 的求职工作流，或 [repo-tutor](https://github.com/bmdy6/repo-tutor) 生成的带源码出处课程。
+继续探索：[footage-mcp](https://github.com/bmdy6/footage-mcp) 的媒体素材工作流，以及 [repo-tutor](https://github.com/bmdy6/repo-tutor) 生成的带源码出处课程。
 
 <sub>research-mcp 卡片图片记录旧版五源搜索；当前渠道与选源方式见项目仓库。</sub>
 
@@ -58,9 +58,9 @@ Tools for AI agents, and personal projects built around real workflows.
 
 | 项目 | 做什么 | 使用入口 | 技术 · 许可 |
 |:---|:---|:---|:---|
+| [**job-agent-mcp**](https://github.com/bmdy6/job-agent-mcp) | 让 Claude Code / Codex 协助采集岗位、评分和写招呼语；配置 BOSS、智联、猎聘、51job 的投递与回执核对，HR 回复可推送 Telegram | MCP | Python · MIT |
 | [**stylepolish**](https://github.com/bmdy6/stylepolish) | macOS 菜单栏润色应用：在输入框停笔后给出润色建议，保留你的口吻，发送仍由你确认。[下载最新版](https://github.com/bmdy6/stylepolish/releases/latest) | macOS | Swift · MIT |
 | [**zhiyin**](https://github.com/bmdy6/zhiyin) | 知音：向 Agent 提供本机微信统计、原文与历史回复上下文，由 Agent 分析和起草 | CLI / MCP | Python · MIT |
-| [**job-agent-mcp**](https://github.com/bmdy6/job-agent-mcp) | 让 Claude Code / Codex 协助采集岗位、评分和写招呼语；配置 BOSS、智联、猎聘、51job 的投递与回执核对，HR 回复可推送 Telegram | MCP | Python · MIT |
 | [**visionary**](https://github.com/bmdy6/visionary) | AI 生图工作台：网页、AI 助手和 MCP 三个入口共用积分；参考图继续改、作品历史、管理后台，agent 用个人 Token 积分够就直接生成。由原 media-workspace 和 image-mcp 合并而来 | Web / MCP | React + FastAPI · MIT |
 | [**health-records**](https://github.com/bmdy6/health-records) | 健康记录：饮食、训练、体重和目标共用一份记录，聊天时记下，网页回看。[项目说明](project-health-records.md) | Web / MCP | TypeScript · MIT |
 | [**studybuddy**](https://github.com/bmdy6/studybuddy) | 知了：孩子知道第一步做什么，家长在微信日报里看见学了什么。[项目说明](project-studybuddy.md) | Web | React + FastAPI · AGPL-3.0 |
