@@ -8,7 +8,7 @@
 
 Tools for AI agents, and personal projects built around real workflows.
 
-[通用 Agent 工具](#通用-agent-工具) · [场景应用](#场景应用) · [开发技能](#开发技能) · [Agent 实验](#agent-实验) · [网站与收藏](#网站与收藏)
+[通用 Agent 工具](#通用-agent-工具) · [场景应用](#场景应用) · [开发技能](#开发技能) · [网站与收藏](#网站与收藏)
 
 </div>
 
@@ -45,7 +45,6 @@ Tools for AI agents, and personal projects built around real workflows.
 | [**repo-tutor**](https://github.com/bmdy6/repo-tutor) | 把陌生 Python 代码库变成带源码出处的课程。[Flask 示例](https://github.com/bmdy6/repo-tutor/tree/main/examples/flask) | CLI / MCP | Python · MIT |
 | [**footage-mcp**](https://github.com/bmdy6/footage-mcp) | 按文案搜索视频、音乐和音效，抽帧检查后下载，导出署名与授权信息 | CLI / MCP | Python · MIT |
 | [**mac-doctor-mcp**](https://github.com/bmdy6/mac-doctor-mcp) | 让 AI 检查 Mac 内存和存储，出带确认码的清理方案，先移入隔离区、可回滚 | MCP | Python · MIT |
-| [**ai-vault**](https://github.com/bmdy6/ai-vault) | 集中管理 AI 工具和脚本的 API Key，可选加密同步到自己的 Supabase | CLI | Python + Supabase · MIT |
 
 <a id="应用"></a>
 
@@ -61,9 +60,6 @@ Tools for AI agents, and personal projects built around real workflows.
 | [**stylepolish**](https://github.com/bmdy6/stylepolish) | macOS 菜单栏润色应用：在输入框停笔后给出润色建议，保留你的口吻，发送仍由你确认。[下载最新版](https://github.com/bmdy6/stylepolish/releases/latest) | macOS | Swift · MIT |
 | [**zhiyin**](https://github.com/bmdy6/zhiyin) | 知音：内置原 wechat-mac-export 离线导出与知识库增量刷新，向 Agent 提供本机微信统计、原文与历史回复上下文，由 Agent 分析和起草 | CLI / MCP / Skill | Python · MIT |
 | [**visionary**](https://github.com/bmdy6/visionary) | AI 生图工作台：网页、AI 助手和 MCP 三个入口共用积分；参考图继续改、作品历史、管理后台，agent 用个人 Token 积分够就直接生成。由原 media-workspace 和 image-mcp 合并而来 | Web / MCP | React + FastAPI · MIT |
-| [**health-records**](https://github.com/bmdy6/health-records) | 健康记录：饮食、训练、体重和目标共用一份记录，聊天时记下，网页回看。[项目说明](project-health-records.md) | Web / MCP | TypeScript · MIT |
-| [**studybuddy**](https://github.com/bmdy6/studybuddy) | 知了：孩子知道第一步做什么，家长在微信日报里看见学了什么。[项目说明](project-studybuddy.md) | Web | React + FastAPI · AGPL-3.0 |
-| [**hermes-group-agent**](https://github.com/bmdy6/hermes-group-agent) | 基于 Hermes 的 Telegram 群助手：@ 回答、共享上下文，可配置只读 GitHub/Linear 查询和 X 摘要 | Telegram / Hermes | Python · MIT |
 
 <a id="agent-技能"></a>
 
@@ -75,26 +71,16 @@ Tools for AI agents, and personal projects built around real workflows.
 |:---|:---|:---|:---|
 | [**agent-skills**](https://github.com/bmdy6/agent-skills) | 日常开发与写作的 17 个 Agent 技能合集：提交前复核、写 Issue、读代码写 README、提取设计规范、中文文风润色、会话保活、学习沉淀与任务交接（已收编原 `skill-*` 独立仓） | Skill | Python / JS / Markdown · MIT |
 
-## Agent 实验
-
-用于探索 Agent 运行、记忆复盘和内容筛选流程的独立实现。
-
-| 项目 | 做什么 | 使用入口 | 技术 · 许可 |
-|:---|:---|:---|:---|
-| [**jingwei**](https://github.com/bmdy6/jingwei) | 精卫：终端里的通用 Agent，两层本地记忆，每次会话后复盘并把经验攒成规则 | CLI / 网关 | Python · MIT |
-| [**inspiration-radar**](https://github.com/bmdy6/inspiration-radar) | 为开发者生成 GitHub 项目与文章灵感日报，核验证据后永久去重，输出本地 Markdown 和 JSON | CLI | Python · MIT |
-
 <a id="精选资源"></a>
 
 ## 网站与收藏
 
-个人作品入口，以及按用途维护的项目和游戏目录。
+个人作品入口，以及按用途维护的项目目录。
 
 | 项目 | 做什么 | 使用入口 |
 |:---|:---|:---|
 | [**xiaoliang-tech**](https://github.com/bmdy6/xiaoliang-tech) | 个人主页：作品、书房和做法，纯静态单页 | [个人主页](https://xiaoliang.tech) |
 | [**awesome-picks**](https://github.com/bmdy6/awesome-picks) | 按用途整理 GitHub 项目，区分收藏、试用和在用，保留亮点与取舍 | [项目收藏](https://github.com/bmdy6/awesome-picks) |
-| [**awesome-browser-games-zh**](https://github.com/bmdy6/awesome-browser-games-zh) | 中文网页游戏导航，按玩法提供官方游玩与源码入口 | [网页游戏馆](https://bmdy6.github.io/awesome-browser-games-zh/) |
 
 ---
 
