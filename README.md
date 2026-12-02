@@ -45,7 +45,6 @@ Tools for AI agents, and personal projects built around real workflows.
 | [**repo-tutor**](https://github.com/bmdy6/repo-tutor) | 把陌生 Python 代码库变成带源码出处的课程。[Flask 示例](https://github.com/bmdy6/repo-tutor/tree/main/examples/flask) | CLI / MCP | Python · MIT |
 | [**footage-mcp**](https://github.com/bmdy6/footage-mcp) | 按文案搜索视频、音乐和音效，抽帧检查后下载，导出署名与授权信息 | CLI / MCP | Python · MIT |
 | [**mac-doctor-mcp**](https://github.com/bmdy6/mac-doctor-mcp) | 让 AI 检查 Mac 内存和存储，出带确认码的清理方案，先移入隔离区、可回滚 | MCP | Python · MIT |
-| [**wechat-mac-export**](https://github.com/bmdy6/wechat-mac-export) | 离线导出 macOS 微信聊天记录：只处理加密副本，逐页校验后导出 JSONL、Markdown 和统计，附 Agent 技能 | CLI / Skill | Python · MIT |
 | [**ai-vault**](https://github.com/bmdy6/ai-vault) | 集中管理 AI 工具和脚本的 API Key，可选加密同步到自己的 Supabase | CLI | Python + Supabase · MIT |
 
 <a id="应用"></a>
@@ -60,7 +59,7 @@ Tools for AI agents, and personal projects built around real workflows.
 |:---|:---|:---|:---|
 | [**job-agent-mcp**](https://github.com/bmdy6/job-agent-mcp) | 让 Claude Code / Codex 协助采集岗位、评分和写招呼语；配置 BOSS、智联、猎聘、51job 的投递与回执核对，HR 回复可推送 Telegram | MCP | Python · MIT |
 | [**stylepolish**](https://github.com/bmdy6/stylepolish) | macOS 菜单栏润色应用：在输入框停笔后给出润色建议，保留你的口吻，发送仍由你确认。[下载最新版](https://github.com/bmdy6/stylepolish/releases/latest) | macOS | Swift · MIT |
-| [**zhiyin**](https://github.com/bmdy6/zhiyin) | 知音：向 Agent 提供本机微信统计、原文与历史回复上下文，由 Agent 分析和起草 | CLI / MCP | Python · MIT |
+| [**zhiyin**](https://github.com/bmdy6/zhiyin) | 知音：内置原 wechat-mac-export 离线导出与知识库增量刷新，向 Agent 提供本机微信统计、原文与历史回复上下文，由 Agent 分析和起草 | CLI / MCP / Skill | Python · MIT |
 | [**visionary**](https://github.com/bmdy6/visionary) | AI 生图工作台：网页、AI 助手和 MCP 三个入口共用积分；参考图继续改、作品历史、管理后台，agent 用个人 Token 积分够就直接生成。由原 media-workspace 和 image-mcp 合并而来 | Web / MCP | React + FastAPI · MIT |
 | [**health-records**](https://github.com/bmdy6/health-records) | 健康记录：饮食、训练、体重和目标共用一份记录，聊天时记下，网页回看。[项目说明](project-health-records.md) | Web / MCP | TypeScript · MIT |
 | [**studybuddy**](https://github.com/bmdy6/studybuddy) | 知了：孩子知道第一步做什么，家长在微信日报里看见学了什么。[项目说明](project-studybuddy.md) | Web | React + FastAPI · AGPL-3.0 |
@@ -74,11 +73,7 @@ Tools for AI agents, and personal projects built around real workflows.
 
 | 项目 | 做什么 | 使用入口 | 技术 · 许可 |
 |:---|:---|:---|:---|
-| [**agent-skills**](https://github.com/bmdy6/agent-skills) | 日常开发用的 13 个 Agent 技能：提交前复核、写 Issue、学习沉淀和任务交接 | Skill | Python + Markdown · MIT |
-| [**skill-readme-from-code**](https://github.com/bmdy6/skill-readme-from-code) | 读代码写 README：实际运行命令核对用法，每句说明都能回到代码验证 | Skill | JavaScript · MIT |
-| [**skill-design-from-sites**](https://github.com/bmdy6/skill-design-from-sites) | 从喜欢的网站提取设计规范，每个设计值都能追溯到 CSS 来源 | Skill | JavaScript · MIT |
-| [**skill-style-polish**](https://github.com/bmdy6/skill-style-polish) | 从本地 agent 会话提取中文文风档案，再按你的口吻润色 | Skill | Python · MIT |
-| [**skill-bot-keepalive**](https://github.com/bmdy6/skill-bot-keepalive) | 让你电脑上的客户端一直连着 Grok 云端电脑的远程会话，持续用 Claude：连接检查、省额度保活、断线修复 | Skill | Python · MIT |
+| [**agent-skills**](https://github.com/bmdy6/agent-skills) | 日常开发与写作的 17 个 Agent 技能合集：提交前复核、写 Issue、读代码写 README、提取设计规范、中文文风润色、会话保活、学习沉淀与任务交接（已收编原 `skill-*` 独立仓） | Skill | Python / JS / Markdown · MIT |
 
 ## Agent 实验
 
