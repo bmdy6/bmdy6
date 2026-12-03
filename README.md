@@ -25,7 +25,7 @@ Tools for AI agents, and personal projects built around real workflows.
 </tr>
 </table>
 
-继续探索：[footage-mcp](https://github.com/bmdy6/footage-mcp) 的媒体素材工作流，以及 [repo-tutor](https://github.com/bmdy6/repo-tutor) 生成的带源码出处课程。
+继续探索：[zhiyin](https://github.com/bmdy6/zhiyin) 的微信离线导出与上下文 MCP、[agent-skills](https://github.com/bmdy6/agent-skills) 的 17 个开发技能、[footage-mcp](https://github.com/bmdy6/footage-mcp) 的媒体素材工作流，以及 [repo-tutor](https://github.com/bmdy6/repo-tutor) 生成的带源码出处课程。
 
 <sub>research-mcp 卡片图片记录旧版五源搜索；当前渠道与选源方式见项目仓库。</sub>
 
@@ -87,7 +87,7 @@ Tools for AI agents, and personal projects built around real workflows.
 <sub>安装方式、运行要求、测试范围和未验证项以各仓库为准。[历史验收记录（2026-11-09 至 11-10）](docs/acceptance-2026-11-09.md)仅保留当时结果。</sub>
 
 <!--
-维护原则：按主要用途归入通用 Agent 工具、场景应用、开发技能、Agent 实验、网站与收藏；MCP、CLI、Skill、Web 等作为使用入口，不重复列项目。
+维护原则：按主要用途归入通用 Agent 工具、场景应用、开发技能、网站与收藏；MCP、CLI、Skill、Web 等作为使用入口，不重复列项目。
 保留有明确用途的公开项目，已归档前身和 fork 不作为独立代表作重复展示。
 介绍依据项目当前 README 和实际入口，许可以各仓库 LICENSE 为准；历史图像注明版本，不将历史验收当作当前全部功能承诺。
 新增或下线项目时检查完整目录、首屏推荐和链接，避免维护手填数量徽章。
